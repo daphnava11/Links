@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nick — Links</title>
+  <meta name="description" content="All my links in one place." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%23000000'/%3E%3Ctext x='50' y='63' font-size='60' text-anchor='middle' fill='white' font-family='Segoe UI, Roboto, Arial, sans-serif'%3EN%3C/text%3E%3C/svg%3E" />
+  <meta property="og:title" content="Nick — Links" />
+  <meta property="og:description" content="All my links in one place." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="" />
+  <meta name="theme-color" content="#0f172a" />
+  <style>
+    :root {
+      --bg: #0b1220;
+      --card: #0f172a;
+      --card-2: #111827;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --ring: #60a5fa;
+      --accent: #22d3ee; /* cyan */
+      --radius: 1.25rem;
+      --shadow: 0 15px 35px rgba(0,0,0,.35), 0 5px 15px rgba(0,0,0,.2);
+    }
+    @media (prefers-color-scheme: light) {
+      :root { --bg:#f8fafc; --card:#ffffff; --card-2:#f1f5f9; --text:#0f172a; --muted:#475569; --ring:#2563eb; }
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      color:var(--text); background:radial-gradient(1200px 600px at 10% -10%, rgba(34,211,238,.12), transparent 60%),
+                         radial-gradient(800px 400px at 110% 10%, rgba(96,165,250,.12), transparent 60%), var(--bg);
+      display:grid; place-items:center; padding:32px;
+    }
+    .wrap{ width:min(720px, 100%); }
+    .card{
+      background:linear-gradient(145deg, rgba(255,255,255,.04), rgba(255,255,255,0));
+      border:1px solid rgba(148,163,184,.18);
+      backdrop-filter: blur(8px);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow:hidden;
+    }
+    header{ display:flex; gap:16px; align-items:center; padding:24px; background:linear-gradient(180deg, rgba(34,211,238,.06), transparent); }
+    .pfp{ width:72px; height:72px; border-radius:50%; border:2px solid rgba(255,255,255,.15); object-fit:cover; background:linear-gradient(135deg, #1f2937, #0f172a); }
+    .hgroup{ flex:1; }
+    h1{ font-size:clamp(20px, 4vw, 28px); margin:0 0 4px; letter-spacing:.2px; }
+    .tagline{ margin:0; color:var(--muted); font-size:clamp(14px, 2.5vw, 16px); }
+    .grid{ display:grid; grid-template-columns:1fr; gap:12px; padding:16px; }
+    @media (min-width:560px){ .grid{ grid-template-columns:1fr 1fr; } }
+    .link{
+      display:flex; align-items:center; gap:14px; padding:16px 18px; text-decoration:none; color:inherit;
+      background: var(--card);
+      border:1px solid rgba(148,163,184,.18);
+      border-radius: calc(var(--radius) - .5rem);
+      transition: transform .15s ease, border-color .15s ease, background .15s ease, box-shadow .15s ease;
+    }
+    .link:hover{ transform: translateY(-2px); border-color: rgba(34,211,238,.55); box-shadow:0 10px 25px rgba(34,211,238,.15); }
+    .icon{ width:22px; height:22px; display:grid; place-items:center }
+    .lbl{ font-weight:600; letter-spacing:.2px }
+    .muted{ color:var(--muted); font-size:13px }
+    .meta{ display:flex; gap:12px; align-items:center; padding:0 24px 20px; color:var(--muted); font-size:13px }
+    .badge{ padding:6px 10px; background: var(--card-2); border:1px solid rgba(148,163,184,.18); border-radius:999px }
+    footer{ padding:16px 24px 22px; display:flex; justify-content:space-between; align-items:center; color:var(--muted); font-size:12px }
+    .cta{ display:inline-flex; align-items:center; gap:10px; padding:10px 14px; font-weight:600; color:var(--text); text-decoration:none; border-radius:12px; border:1px solid rgba(148,163,184,.25); background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02)); }
+    .cta:hover{ border-color: rgba(34,211,238,.6); }
+    .sr-only{ position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0 }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Nick",
+    "url": "https://example.com/links",
+    "sameAs": [
+      "https://instagram.com/yourhandle",
+      "https://www.youtube.com/@yourhandle",
+      "https://x.com/yourhandle",
+      "https://www.tiktok.com/@yourhandle",
+      "https://www.twitch.tv/yourhandle",
+      "https://github.com/yourhandle",
+      "https://www.linkedin.com/in/yourhandle/"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <main class="wrap card" role="main">
+    <header>
+      <img class="pfp" src="https://avatars.githubusercontent.com/u/9919?s=200" alt="Your profile photo" />
+      <div class="hgroup">
+        <h1>Nick</h1>
+        <p class="tagline">Creator • Tinkerer • Car enjoyer</p>
+      </div>
+      <a class="cta" href="mailto:hello@example.com"><span aria-hidden="true">✉️</span> Contact</a>
+    </header>
+
+    <section class="grid" aria-label="Primary links">
+      <a class="link" href="https://instagram.com/yourhandle" target="_blank" rel="noopener me">
+        <span class="icon" aria-hidden="true">📸</span>
+        <div>
+          <div class="lbl">Instagram</div>
+          <div class="muted">Photos, stories, behind‑the‑scenes</div>
+        </div>
+      </a>
+
+      <a class="link" href="https://www.youtube.com/@yourhandle" target="_blank" rel="noopener me">
+        <span class="icon" aria-hidden="true">▶️</span>
+        <div>
+          <div class="lbl">YouTube</div>
+          <div class="muted">Shorts & longer videos</div>
+        </div>
+      </a>
+
+      <a class="link" href="https://x.com/yourhandle" target="_blank" rel="noopener me">
+        <span class="icon" aria-hidden="true">🗨️</span>
+        <div>
+          <div class="lbl">X / Twitter</div>
+          <div class="muted">Hot takes & updates</div>
+        </div>
+      </a>
+
+      <a class="link" href="https://www.tiktok.com/@yourhandle" target="_blank" rel="noopener me">
+        <span class="icon" aria-hidden="true">🎵</span>
+        <div>
+          <div class="lbl">TikTok</div>
+          <div class="muted">Quick hits & trends</div>
+        </div>
+      </a>
+
+      <a class="link" href="https://www.twitch.tv/yourhandle" target="_blank" rel="noopener me">
+        <span class="icon" aria-hidden="true">🎮</span>
+        <div>
+          <div class="lbl">Twitch</div>
+          <div class="muted">Live streams</div>
+        </div>
+      </a>
+
+      <a class="link" href="https://github.com/yourhandle" target="_blank" rel="noopener me">
+        <span class="icon" aria-hidden="true">💻</span>
+        <div>
+          <div class="lbl">GitHub</div>
+          <div class="muted">Code & projects</div>
+        </div>
+      </a>
+
+      <a class="link" href="https://www.linkedin.com/in/yourhandle/" target="_blank" rel="noopener me">
+        <span class="icon" aria-hidden="true">💼</span>
+        <div>
+          <div class="lbl">LinkedIn</div>
+          <div class="muted">Work & collabs</div>
+        </div>
+      </a>
+
+      <a class="link" href="mailto:hello@example.com" target="_blank" rel="noopener me">
+        <span class="icon" aria-hidden="true">✉️</span>
+        <div>
+          <div class="lbl">Email</div>
+          <div class="muted">hello@example.com</div>
+        </div>
+      </a>
+
+      <a class="link" href="https://t.me/yourhandle" target="_blank" rel="noopener me">
+        <span class="icon" aria-hidden="true">✈️</span>
+        <div>
+          <div class="lbl">Telegram</div>
+          <div class="muted">DMs open</div>
+        </div>
+      </a>
+
+      <a class="link" href="https://wa.me/34123456789" target="_blank" rel="noopener">
+        <span class="icon" aria-hidden="true">💬</span>
+        <div>
+          <div class="lbl">WhatsApp</div>
+          <div class="muted">Tap to chat</div>
+        </div>
+      </a>
+    </section>
+
+    <div class="meta" aria-label="Extras">
+      <span class="badge">Spain / EU</span>
+      <span class="badge">New videos weekly</span>
+      <span class="badge">Business: hello@example.com</span>
+    </div>
+
+    <footer>
+      <span>© <span id="y"></span> Nick</span>
+      <a class="cta" href="#" onclick="navigator.clipboard.writeText(location.href); this.textContent='Copied link!'; return false;">Share this page</a>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
